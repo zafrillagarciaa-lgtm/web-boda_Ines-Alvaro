@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmar Asistencia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="boda.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Confirmación de Asistencia</h1>
+
+        <form id="rsvpForm" name="rsvp" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+
+    <input type="hidden" name="form-name" value="rsvp">
+    <p style="display:none"><label>No rellenar: <input name="bot-field"></label></p>
+
+    <input
+        type="text"
+        name="nombre"
+        placeholder="Nombre y apellidos"
+        required>
+
+    <select name="asiste" required>
+        <option value="">¿Asistirás?</option>
+        <option value="Sí">Sí</option>
+        <option value="No">No</option>
+    </select>
+
+    <select name="acompanante" required>
+        <option value="">¿Vendrás con acompañante?</option>
+        <option value="Sí">Sí</option>
+        <option value="No">No</option>
+    </select>
+
+    <input
+        type="text"
+        name="nombreAcompanante"
+        placeholder="Nombre del acompañante">
+
+    <select name="alergias" required>
+        <option value="">¿Tienes alergias o intolerancias?</option>
+        <option value="No">No</option>
+        <option value="Sí">Sí</option>
+    </select>
+
+    <input
+        type="text"
+        name="detalleAlergias"
+        placeholder="Indica alergias o intolerancias alimentarias">
+<textarea
+    name="comentarios"
+    placeholder="Comentarios adicionales (opcional)">
+</textarea>
+
+    <button type="submit">
+        Confirmar asistencia
+    </button>
+
+</form>
+<p id="mensaje"></p>
+
+        <a href="index.html" class="btn">Volver al inicio</a>
+    </div>
+    <script src="main.js"></script>
+
+</body>
+</html>

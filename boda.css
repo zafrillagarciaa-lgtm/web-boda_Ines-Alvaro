@@ -1,0 +1,591 @@
+/* =========================
+   RESET GENERAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* =========================
+   ESTILOS GENERALES
+========================= */
+
+body{
+
+    font-family:'Montserrat', sans-serif;
+
+    background:
+    linear-gradient(
+        rgba(245,239,230,.95),
+        rgba(245,239,230,.98)
+    );
+
+    color:#6B5B4D;
+
+    line-height:1.6;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    position:relative;
+}
+
+/* Fondo de hojas otoñales */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    background-image:
+        radial-gradient(ellipse 120px 80px at 15% 20%, rgba(166,123,91,0.08) 0%, transparent 70%),
+        radial-gradient(ellipse 90px 120px at 85% 65%, rgba(200,162,122,0.07) 0%, transparent 70%),
+        radial-gradient(ellipse 100px 70px at 50% 85%, rgba(166,123,91,0.06) 0%, transparent 70%),
+        radial-gradient(ellipse 80px 100px at 30% 55%, rgba(200,162,122,0.05) 0%, transparent 70%);
+
+    background-size:auto;
+
+    opacity:1;
+
+    pointer-events:none;
+
+    z-index:-1;
+}
+
+/* =========================
+   PORTADA
+========================= */
+
+.hero{
+
+    position:relative;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:
+        linear-gradient(160deg,
+            #7A5C47 0%,
+            #A67B5B 25%,
+            #B8936A 45%,
+            #C8A27A 65%,
+            #9E7A5C 85%,
+            #7A5C47 100%);
+
+    background-size:cover;
+
+    background-position:center;
+}
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(245,239,230,.55);
+
+    backdrop-filter:blur(2px);
+}
+
+.hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    max-width:900px;
+
+    padding:20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+}
+
+/* =========================
+   ANIMACIONES
+========================= */
+
+.hero-content,
+.container,
+.card{
+
+    animation:fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+    }
+}
+
+/* =========================
+   TIPOGRAFÍA
+========================= */
+
+h1,
+h2{
+
+    font-family:'Cormorant Garamond', serif;
+
+    color:#A67B5B;
+
+    text-align:center;
+}
+
+h1::after,
+h2::after{
+
+    content:"";
+
+    display:block;
+
+    width:80px;
+
+    height:2px;
+
+    background:#C8A27A;
+
+    margin:15px auto 0;
+}
+
+.hero h1{
+
+    font-size:5rem;
+
+    font-weight:600;
+
+    margin-bottom:10px;
+}
+
+h1{
+
+    margin-bottom:30px;
+}
+
+h2{
+
+    font-size:2.3rem;
+
+    margin-bottom:20px;
+}
+
+.fecha{
+
+    font-size:1.3rem;
+
+    letter-spacing:2px;
+
+    margin-bottom:30px;
+}
+
+.frase{
+
+    margin-top:15px;
+
+    font-style:italic;
+
+    font-size:1.1rem;
+}
+
+/* =========================
+   CUENTA ATRÁS
+========================= */
+
+.countdown{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:30px;
+}
+
+.countdown div{
+
+    background:rgba(255,255,255,.80);
+
+    padding:16px;
+
+    border-radius:15px;
+
+    min-width:95px;
+
+    box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.countdown span{
+
+    display:block;
+
+    font-size:2rem;
+
+    font-weight:bold;
+}
+
+.countdown small{
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+    font-size:.8rem;
+}
+
+/* =========================
+   MENÚ INICIO
+========================= */
+
+.menu{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    margin-top:15px;
+}
+
+.card{
+
+
+    width:240px;
+
+    padding:20px;
+
+    font-size:1.1rem;
+
+    letter-spacing:0.5px;
+
+    background:rgba(255,255,255,.90);
+
+    border:1px solid rgba(166,123,91,.2);
+
+    border-radius:16px;
+
+    text-decoration:none;
+
+    color:#6B5B4D;
+
+    text-align:center;
+
+    transition:.3s;
+
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+
+}
+
+.card:hover{
+
+
+    transform:translateY(-4px);
+
+    background:white;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+}
+
+/* =========================
+   CONTENIDO INTERIOR
+========================= */
+
+.container{
+
+    max-width:1000px;
+
+    margin:auto;
+
+    padding:80px 30px;
+}
+
+section{
+
+    margin:60px 0;
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+.btn{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    padding:14px 28px;
+
+    border-radius:10px;
+
+    background:#C8A27A;
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.10);
+}
+
+.btn:hover{
+
+    background:#A67B5B;
+
+    transform:translateY(-2px);
+}
+
+/* =========================
+   INFORMACIÓN IMPORTANTE
+========================= */
+
+.adultos{
+
+    max-width:700px;
+
+    margin:auto;
+
+    background:rgba(255,255,255,.80);
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+}
+
+.nota{
+
+    background:#fff;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    margin-bottom:20px;
+
+    text-align:center;
+}
+
+/* =========================
+   CÓMO LLEGAR
+========================= */
+
+.como-llegar{
+
+    list-style:none;
+
+    padding:0;
+}
+
+.como-llegar li{
+
+    margin:15px 0;
+
+    font-size:1.05rem;
+}
+
+/* =========================
+   MAPA
+========================= */
+
+iframe{
+
+    width:100%;
+
+    height:450px;
+
+    border:none;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+/* =========================
+   FORMULARIOS RSVP
+========================= */
+
+form{
+
+    max-width:600px;
+
+    margin:auto;
+}
+
+input,
+select,
+textarea{
+
+    width:100%;
+
+    padding:14px;
+
+    margin-bottom:15px;
+
+    border:1px solid #D8C3A5;
+
+    border-radius:10px;
+
+    font-family:'Montserrat', sans-serif;
+
+    background:white;
+}
+
+textarea{
+
+    min-height:120px;
+
+    resize:vertical;
+}
+
+button{
+
+    border:none;
+
+    cursor:pointer;
+
+    padding:14px 30px;
+
+    border-radius:10px;
+
+    background:#C8A27A;
+
+    color:white;
+
+    transition:.3s;
+}
+
+button:hover{
+
+    background:#A67B5B;
+}
+
+/* =========================
+   GALERÍA
+========================= */
+
+.intro-galeria{
+
+    max-width:700px;
+
+    margin:0 auto 30px auto;
+
+    text-align:center;
+
+    font-size:1.1rem;
+}
+
+.mensaje-galeria{
+
+    max-width:700px;
+
+    margin:40px auto;
+
+    padding:40px;
+
+    background:rgba(255,255,255,.80);
+
+    border-radius:20px;
+
+    backdrop-filter:blur(5px);
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    text-align:center;
+}
+
+.mensaje-galeria p{
+
+    margin-bottom:15px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .hero h1{
+
+        font-size:3rem;
+    }
+
+    .fecha{
+
+        font-size:1rem;
+    }
+
+    .countdown{
+
+        gap:10px;
+    }
+
+    .countdown div{
+
+        min-width:70px;
+
+        padding:12px;
+    }
+
+    .countdown span{
+
+        font-size:1.5rem;
+    }
+
+    .menu{
+
+        flex-direction:column;
+
+        gap:10px;
+    }
+
+    .card{
+
+        width:220px;
+    }
+
+    iframe{
+
+        height:300px;
+    }
+}
